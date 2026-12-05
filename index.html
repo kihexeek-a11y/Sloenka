@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f0e7">
+  <meta name="description" content="Sloenka Coffee & Gastro Bakery — good coffee, warm bread, and a little time for yourself.">
+  <title>Sloenka — Coffee & Gastro Bakery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topline">Fresh from the oven, every morning · Come say hello</div>
+  <header>
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Sloenka home">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span>SLOENKA</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.5"/>
+        </svg>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#story">Our story</a>
+        <a href="#menu">The menu</a>
+        <a href="#visit">Find us</a>
+        <a class="nav-cta" href="#visit">Visit Sloenka</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <p class="eyebrow">Coffee · Bread · Good company</p>
+        <h1>A slower kind<br>of morning.</h1>
+        <p class="hero-copy">Small-batch bakes, beautiful coffee, and the kind of welcome that makes you want to stay a little longer.</p>
+        <a class="button" href="#menu">A taste of Sloenka <span aria-hidden="true">&nbsp;↗</span></a>
+      </div>
+      <span class="hero-note">Made with care, served with a smile</span>
+    </section>
+
+    <section class="intro wrap" id="story">
+      <div>
+        <p class="eyebrow" style="color: var(--rust)">A little neighbourhood magic</p>
+        <h2>Good things take<br>their time.</h2>
+        <p class="intro-copy">At Sloenka, we believe the best days begin around a table. We bake by hand, pour with purpose, and make room for one more — whether you’re popping in for a flat white or settling in for brunch.</p>
+        <a class="text-link" href="#visit">Get to know us&nbsp; ↗</a>
+      </div>
+      <div class="intro-image" role="img" aria-label="A warm, sunlit neighbourhood coffee shop"></div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">A few of our favourites</p>
+          <h2>Made fresh. Enjoyed slowly.</h2>
+          <p>Good ingredients, a little patience, and lots of love.</p>
+        </div>
+        <div class="menu-grid">
+          <article class="menu-card">
+            <div class="menu-photo photo-bread" role="img" aria-label="Freshly baked artisan sourdough"></div>
+            <div class="menu-card-copy">
+              <h3>From our oven</h3>
+              <p>Slow-fermented sourdough, flaky morning pastries, and something sweet for the walk home.</p>
+            </div>
+          </article>
+          <article class="menu-card">
+            <div class="menu-photo photo-coffee" role="img" aria-label="A freshly poured cup of coffee"></div>
+            <div class="menu-card-copy">
+              <h3>From our bar</h3>
+              <p>Thoughtfully sourced beans, dialled-in espresso, and a really lovely cup of coffee.</p>
+            </div>
+          </article>
+          <article class="menu-card">
+            <div class="menu-photo photo-pastry" role="img" aria-label="A selection of freshly baked pastries"></div>
+            <div class="menu-card-copy">
+              <h3>From our kitchen</h3>
+              <p>Seasonal brunch plates and generous sandwiches, made with the best of what’s in season.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="visit wrap" id="visit">
+      <div>
+        <p class="eyebrow" style="color: var(--rust)">Your table is waiting</p>
+        <h2>Drop by for a coffee. Stay for a while.</h2>
+        <a class="button" href="https://maps.google.com/?q=Sloenka+Coffee+Bakery" target="_blank" rel="noreferrer">Find us on the map&nbsp; ↗</a>
+      </div>
+      <div class="visit-info">
+        <div>
+          <h3>Come find us</h3>
+          <p>Your neighbourhood, your new favourite corner.</p>
+          <p>Pop in — we’ll put the kettle on.</p>
+        </div>
+        <div>
+          <h3>When we’re here</h3>
+          <p>Monday – Friday<br>8:00 – 17:00</p>
+          <p>Weekends<br>9:00 – 16:00</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner wrap">
+      <a class="brand" href="#home">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span>SLOENKA · COFFEE & GASTRO BAKERY</span>
+      </a>
+      <p class="copyright">Made for slow mornings and good company.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
